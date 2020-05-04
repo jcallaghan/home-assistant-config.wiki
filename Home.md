@@ -1,1 +1,4 @@
-Welcome to the home-assistant-config wiki!
+
+
+* Fritzing
+* [Adafruit Fritzing-Library](https://github.com/adafruit/Fritzing-Library/tree/master/parts)
