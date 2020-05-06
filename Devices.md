@@ -1,6 +1,18 @@
 ## Sonos
-* 1 x Sonos One
-* 1 x Sonos Move
+* 2[4] x Play:One
+* 1[2] x Move
+* 2 x Play:1
+* 2 x Play:5
+* 2 x Play:3
+* 1 x Sub
+* 1 x Playbar
+* 1 x Beam
+
+## Ring
+* 2 x Chime v1
+* 1 x Chime v2
+* 2 x Ring Floodlight
+* 2 x Ring Spotlight (Battery)
 
 ## Xiaomi
 * Xiaomi LYWSD02 sensor (eInk display with clock, temperature, and humidity sensor)
