@@ -1,1 +1,0 @@
-* Xiaomi LYWSD02 sensor
