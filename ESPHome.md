@@ -1,3 +1,5 @@
+![](https://esphome.io/_images/logo-text.svg)
+This Wiki documents my implementation of ESPHome and how my devices are configured.
 ## Install guide
 Local flashing and docker + web
 ## Flashing
