@@ -1,3 +1,5 @@
+*** THIS CONTENT IS DRAFT ***
+
 ![](https://esphome.io/_static/logo-text.svg)
 This Wiki documents my implementation of [ESPHome](https://esphome.io/) and how my devices are configured. 
 
