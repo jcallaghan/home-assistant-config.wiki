@@ -54,6 +54,8 @@ I run ESPHome in a Docker container on my Synology NAS.
 * esptool.py
 * Create config through the dashboard, compile, download the binary and flash
 * Best practice - always start by using secrets, use substitutes to help you create common templates and flash quicker
+* Tools - ESPEasy Flasher; ESP Eash Flasher
+
 
 ## Repo and config management
 My Github repo and how I manage my config
