@@ -1,0 +1,89 @@
+![](https://esphome.io/_static/logo-text.svg)
+This Wiki documents my implementation of [ESPHome](https://esphome.io/) and how my devices are configured. 
+
+ESP compute modules are a key part to my tinkering projects and wherever I can I use ESPHome to manage and integrate them with Home Assistant.
+
+* Install guide
+* Flashing 
+* Common config
+* Custom components
+* Templates
+* Devices
+* Knowledge Articles
+* [Community](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#community)
+
+## Install guide
+
+### Local python installation
+I install ESPHome on my main workstation which I use for flashing.
+
+### Docker
+I run ESPHome in a Docker container on my Synology NAS. 
+
+1. Download the Docker image down from the Registry or use ```cli```.
+	```
+	docker pull esphome/esphome:latest``` or ```docker pull esphome/esphome:dev
+	```
+
+1. Create a new container.
+	```yaml
+	esphome:
+	  container_name: docker-esphome
+	  net: "host"
+	  restart: always
+	  user: 0:0
+	  environment:
+	    - HOME = "/"
+	  image: esphome/esphome:dev
+	  ports:
+	    - 0.0.0.0:6052:6052
+	    - 0.0.0.0:6123:6123
+	  volumes:
+	    - /volume1/docker/esphome-config:/config:rw
+	  command: config/ dashboard
+	```
+1. Create the container using docker-compose ```docker-compose -f docker-esphome.yaml up -d``` command.
+1. ESPHome should be available via the host server at port ```6052```.
+
+## Flashing
+* Instructions about how I flash
+* USB serial tool or a good quality micro USB lead
+* esptool.py
+* Create config through the dashboard, compile, download the binary and flash
+* Best practice - always start by using secrets, use substitutes to help you create common templates and flash quicker
+
+## Repo and config management
+My Github repo and how I manage my config
+
+## Common config
+Yaml includes managing standards. + subsitutions
+Naming etc.
+
+## Custom components
+Call out custom work done.
+
+## Templates
+Quick start YAML for the boards I use.
+| Board | Supplier | Template |
+|-------|----------|----------|
+| D1 Mini | | |
+| ESP32 | | |
+| ESP32Cam | | |
+|Sonoff POWR2 | | |
+| ESP8266 | | |
+
+## Devices
+Summary of my devices.
+| Device | Board | Integration |
+|--------|-------|-------------|
+| Upstairs (ESP32) | | Xiaomi LYWSD02 |
+
+## Knowledge articles
+* Renaming a device.
+* Secrets
+
+## Community
+Links to other repos. Discord. Twitter etc.
+
+* [Discord](https://discord.gg/KhAMKrd)
+* [Albert Nisbet - Using ESPHome on a Raspberry Pi with Docker](https://albertnis.com/posts/esphome-arm/)
