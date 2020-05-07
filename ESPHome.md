@@ -44,7 +44,7 @@ I run ESPHome in a Docker container on my Synology NAS.
 	    - /volume1/docker/esphome-config:/config:rw
 	  command: config/ dashboard
 	```
-1. Create the container using docker-compose ```docker-compose -f docker-esphome.yaml up -d``` command.
+1. Create the container using docker-compose ```docker-compose -f docker-compose.yaml up -d``` command.
 1. ESPHome should be available via the host server at port ```6052```.
 
 ## Flashing
