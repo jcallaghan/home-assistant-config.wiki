@@ -1,3 +1,9 @@
-# ESPHome
-1. Upstairs (ESP32)
-BLE Xiaomi LYWSD02 sensor
+## Install guide (flashing and docker + web)
+## Repo and config management
+## Common config
+## Custom components
+## Knowledge articles
+## Devices
+| Device | Board | Integration |
+|--------|-------|-------------|
+| Upstairs (ESP32) | | Xiaomi LYWSD02 |
