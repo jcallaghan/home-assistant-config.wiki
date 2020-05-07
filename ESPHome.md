@@ -8,6 +8,7 @@ My Github repo and how I manage my config
 Yaml includes managing standards.
 Naming etc.
 ## Custom components
+Call out custom work done.
 ## Templates
 Quick start YAML for the boards I use.
 | Board | Supplier | Template |
@@ -25,3 +26,5 @@ Summary of my devices.
 | Upstairs (ESP32) | | Xiaomi LYWSD02 |
 ## Knowledge articles
 * Renaming a device.
+## Community
+Links to other repos. Discord. Twitter etc.
