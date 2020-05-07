@@ -9,8 +9,9 @@ ESP compute modules are a key part to my tinkering projects and wherever I can I
 * [Flashing](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#flashing)
 * [Common config](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#common-config)
 * [Custom components](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#custom-components)
-* [Templates](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#templates)
+* [Hardware](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#hardware)
 * [Devices](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#devices)
+* [Templates](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#templates)
 * [Knowledge Articles](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#knowledge-articles)
 * [Community](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#community)
 
@@ -64,9 +65,10 @@ Naming etc.
 ## Custom components
 Call out custom work done.
 
-## Templates
-Quick start YAML for the boards I use.
-| Board | Supplier | Template |
+## Hardware
+I have a number of different ESP modules which I have captured in the table below and an associated issue where I capture flashing instructions and any board-specific information. 
+
+| Module | Supplier | Template |
 |-------|----------|----------|
 | D1 Mini | | |
 | ESP32 | | |
@@ -79,6 +81,9 @@ Summary of my devices.
 | Device | Board | Integration |
 |--------|-------|-------------|
 | Upstairs (ESP32) | | Xiaomi LYWSD02 |
+
+## Templates
+Quick start YAML for the boards
 
 ## Knowledge articles
 * Renaming a device.
