@@ -10,10 +10,14 @@ Naming etc.
 ## Custom components
 ## Templates
 Quick start YAML for the boards I use.
-### ESP32
-### D1 Mini
-### ESP32Cam
-### Sonoff POWR2
+| Board | Supplier | Template |
+|-------|----------|----------|
+| D1 Mini | | |
+| ESP32 | | |
+| ESP32Cam | | |
+|Sonoff POWR2 | | |
+| ESP8266 | | |
+
 ## Devices
 Summary of my devices.
 | Device | Board | Integration |
