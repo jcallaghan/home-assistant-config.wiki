@@ -5,7 +5,7 @@ This Wiki documents my implementation of [ESPHome](https://esphome.io/) and how 
 
 ESP compute modules are a key part to my tinkering projects and wherever I can I use ESPHome to manage and integrate them with Home Assistant.
 
-* Install guide
+* [Install guide](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#install-guide)
 * Flashing 
 * Common config
 * Custom components
