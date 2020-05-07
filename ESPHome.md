@@ -70,11 +70,11 @@ Call out custom work done.
 ## Hardware
 I have a number of different ESP modules which I have captured in the table below and an associated issue where I capture flashing instructions and any board-specific information. 
 
-| Module | Supplier | Template |
+| Module | Template | Flashing |
 |-------|----------|----------|
 | D1 Mini | | |
 | ESP32 | | |
-| [ESP32Cam](https://www.amazon.co.uk/Bluetooth-ESP32-CAM-development-Supports-uploading/dp/B07SQQKB16/)| [#49](https://github.com/jcallaghan/home-assistant-config/issues/49)| |
+| [ESP32Cam](https://www.amazon.co.uk/Bluetooth-ESP32-CAM-development-Supports-uploading/dp/B07SQQKB16/)| | [#49](https://github.com/jcallaghan/home-assistant-config/issues/49)|
 |Sonoff POWR2 | | |
 | ESP8266 | | |
 
