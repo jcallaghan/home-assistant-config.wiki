@@ -1,9 +1,23 @@
-## Install guide (flashing and docker + web)
+## Install guide
+Local flashing and docker + web
+## Flashing
+Instructions about how I flash
 ## Repo and config management
+My Github repo and how I manage my config
 ## Common config
+Yaml includes managing standards.
+Naming etc.
 ## Custom components
-## Knowledge articles
+## Templates
+Quick start YAML for the boards I use.
+### ESP32
+### D1 Mini
+### ESP32Cam
+### Sonoff POWR2
 ## Devices
+Summary of my devices.
 | Device | Board | Integration |
 |--------|-------|-------------|
 | Upstairs (ESP32) | | Xiaomi LYWSD02 |
+## Knowledge articles
+* Renaming a device.
