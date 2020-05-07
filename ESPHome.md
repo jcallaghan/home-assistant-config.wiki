@@ -58,7 +58,7 @@ I run ESPHome in a Docker container on my Synology NAS.
 My Github repo and how I manage my config
 
 ## Common config
-Yaml includes managing standards. + subsitutions
+Yaml includes managing standards. + substitutions
 Naming etc.
 
 ## Custom components
@@ -70,7 +70,7 @@ Quick start YAML for the boards I use.
 |-------|----------|----------|
 | D1 Mini | | |
 | ESP32 | | |
-| ESP32Cam | | |
+| [ESP32Cam](https://github.com/jcallaghan/home-assistant-config/issues/49)| | |
 |Sonoff POWR2 | | |
 | ESP8266 | | |
 
