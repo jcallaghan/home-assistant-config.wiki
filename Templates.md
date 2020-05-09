@@ -2,6 +2,11 @@
 * [Home Assistant - Automation Templating](https://www.home-assistant.io/docs/automation/templating/)
 * [Home Assistant - Templating](https://www.home-assistant.io/docs/configuration/templating/)
 
+# States
+Count your entities ``` {{ states | length }} ```.
+
+![](https://user-images.githubusercontent.com/7449908/81469795-f35dcf00-91de-11ea-962a-aea306551348.png)
+
 ### Split string 
 ```jinja
 {% set string = "WDC_WD40AFRX-68N22N0_WD-W17K02E9YF5: 34" %}
