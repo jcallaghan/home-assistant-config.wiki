@@ -90,6 +90,7 @@ Quick start YAML for the boards
 ## Knowledge articles
 * Renaming a device.
 * Secrets
+* [Sliding window average](https://esphome.io/components/sensor/index.html#sliding-window-moving-average-exponential-moving-average)
 
 ## Community
 Links to other repos. Discord. Twitter etc.
