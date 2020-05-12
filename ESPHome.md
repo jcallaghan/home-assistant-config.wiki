@@ -3,8 +3,6 @@
 ![](https://esphome.io/_static/logo-text.svg)
 This Wiki documents my implementation of [ESPHome](https://esphome.io/) and how my devices are configured. 
 
-ESP compute modules are a key part to my tinkering projects and wherever I can I use ESPHome to manage and integrate them with Home Assistant.
-
 * [Install guide](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#install-guide)
 * [Flashing](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#flashing)
 * [Common config](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#common-config)
@@ -14,6 +12,10 @@ ESP compute modules are a key part to my tinkering projects and wherever I can I
 * [Templates](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#templates)
 * [Knowledge Articles](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#knowledge-articles)
 * [Community](https://github.com/jcallaghan/home-assistant-config/wiki/ESPHome#community)
+
+
+## About
+ESP compute modules are a key part to my tinkering projects and wherever I can I use ESPHome to manage and integrate them with Home Assistant.
 
 ## Install guide
 
