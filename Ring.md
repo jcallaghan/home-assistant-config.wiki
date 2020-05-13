@@ -7,3 +7,5 @@ Password: ***
 2fa Code: ***
 "refreshToken":"***"
 ```
+
+https://github.com/tsightler/ring-mqtt
