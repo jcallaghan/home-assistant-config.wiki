@@ -12,3 +12,7 @@ Count your entities ``` {{ states | length }} ```.
 {% set string = "WDC_WD40AFRX-68N22N0_WD-W17K02E9YF5: 34" %}
 {{ string | split(': ')[-1] }}
 ```
+
+### Time
+Convert UNIX timestamp to local time
+```{{ (as_timestamp(state_attr('calendar.name','start_time')) - 18000) | timestamp_local }}```
