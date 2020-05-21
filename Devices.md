@@ -20,3 +20,4 @@
 
 ## Xiaomi
 * Xiaomi LYWSD02 sensor (eInk display with clock, temperature, and humidity sensor)
+* [Xiaomi Aqara Smart Wireless Switch Remote Buttons](https://github.com/jcallaghan/home-assistant-config/issues/72)
