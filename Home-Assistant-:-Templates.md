@@ -3,9 +3,13 @@
 * [Home Assistant - Templating](https://www.home-assistant.io/docs/configuration/templating/)
 
 # States
-Count your entities ``` {{ states | length }} ``` or ```{{ states.automation| list | count }}```.
+## Entities
+Count your entities ``` {{ states | length }} ```.
 
 ![](https://user-images.githubusercontent.com/7449908/81469795-f35dcf00-91de-11ea-962a-aea306551348.png)
+
+## Automations
+Count your automations ```{{ states.automation | list | count }}```.
 
 ### Split string 
 ```jinja
