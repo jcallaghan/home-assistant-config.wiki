@@ -9,3 +9,6 @@ Password: ***
 ```
 
 https://github.com/tsightler/ring-mqtt
+
+
+Hasstopic = homeassistant
