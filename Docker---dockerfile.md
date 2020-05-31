@@ -42,3 +42,34 @@ https://jackstromberg.com/2020/02/home-assistant-z-wave-docker-raspberrypi/
 FROM resin/rpi-raspbian:jessie
 FROM balenalib/rpi-raspbian
 ```
+
+
+## RTL433 docker
+* https://github.com/LinuxChristian/rtl_433-docker/blob/master/Dockerfile
+* https://github.com/sofwerx/rpi-rtl433/blob/master/Dockerfile
+* https://stackoverflow.com/questions/24225647/docker-a-way-to-give-access-to-a-host-usb-or-serial-device
+
+## Meater docker
+* https://github.com/balena-io-library/resin-rpi-raspbian
+* https://github.com/don41382/docker-rpi-python3-with-bluetooth
+* https://medium.com/george-adams-iv/using-raspberry-pi-3-s-bluetooth-in-docker-e9cdf6062d6a
+* https://iotbyhvm.ooo/docker-container-raspberry-pi/
+
+## Variables
+* https://stackoverflow.com/questions/49770999/docker-env-for-python-variables
+* https://github.com/clyra/mqtt-zwift 
+
+## Python 
+* https://stackoverflow.com/questions/25717591/automatically-create-docker-container-and-launch-python-script
+* https://www.linickx.com/docker-your-python-scripts
+* https://runnable.com/docker/python/dockerize-your-python-application
+
+
+
+# Example readme
+## Description
+This is the base image for the Raspberry Pi. For more details about repo, see here.
+
+jcallaghan/image is built weekly? from this repository. For more details about available tags, see dockerhub.
+## Support
+If you're having any problem, please raise an issue on GitHub.
