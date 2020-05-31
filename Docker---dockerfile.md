@@ -54,6 +54,16 @@ FROM balenalib/rpi-raspbian
 * https://github.com/don41382/docker-rpi-python3-with-bluetooth
 * https://medium.com/george-adams-iv/using-raspberry-pi-3-s-bluetooth-in-docker-e9cdf6062d6a
 * https://iotbyhvm.ooo/docker-container-raspberry-pi/
+```
+docker build -t "docker_meater:v1" .
+docker run -a stdin -a stdout -i -t "meater" -it --net host docker_meater:v1
+
+
+
+
+```
+
+
 
 ## Variables
 * https://stackoverflow.com/questions/49770999/docker-env-for-python-variables
