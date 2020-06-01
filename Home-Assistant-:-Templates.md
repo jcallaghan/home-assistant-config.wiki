@@ -20,5 +20,6 @@ Count your automations ```{{ states.automation | list | count }}```.
 ### Time
 Convert UNIX timestamp to local time
 ```{{ (as_timestamp(state_attr('calendar.name','start_time')) - 18000) | timestamp_local }}```
+
 Get the time an automation was last triggered.
 ```{{ as_timestamp(state_attr('automation.name','last_triggered')) | timestamp_custom('%H:%M') }}```
