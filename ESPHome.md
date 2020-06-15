@@ -99,3 +99,11 @@ Links to other repos. Discord. Twitter etc.
 
 * [Discord](https://discord.gg/KhAMKrd)
 * [Albert Nisbet - Using ESPHome on a Raspberry Pi with Docker](https://albertnis.com/posts/esphome-arm/)
+
+
+
+
+
+# Draft
+Warning! You are not connected to the Internet.
+https://github.com/esphome/issues/issues/999
