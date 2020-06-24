@@ -1,3 +1,22 @@
+
+# Naming Standard
+
+When a new device is added I include the area and thing/device and if necessary the sensor type.
+
+Examples:
+* Hall Front Door Keys
+
+This allows me to find devices through their name more easily. 
+
+
+
+
+# Manufactures
+
+
+
+
+
 * Ring
 * Sonos
 * Xiaomi
