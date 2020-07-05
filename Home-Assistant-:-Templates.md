@@ -2,24 +2,41 @@
 * [Home Assistant - Automation Templating](https://www.home-assistant.io/docs/automation/templating/)
 * [Home Assistant - Templating](https://www.home-assistant.io/docs/configuration/templating/)
 
-# States
-## Entities
-Count your entities ``` {{ states | length }} ```.
 
+
+# System
+
+Count your entities.
+```yaml
+{{ states | length }} 
+```
 ![](https://user-images.githubusercontent.com/7449908/81469795-f35dcf00-91de-11ea-962a-aea306551348.png)
 
-## Automations
-Count your automations ```{{ states.automation | list | count }}```.
+Count your automations.
+```yaml
+{{ states.automation | list | count }}
+```
 
-### Split string 
-```jinja
+# Automations
+
+## Split string 
+```yaml
 {% set string = "WDC_WD40AFRX-68N22N0_WD-W17K02E9YF5: 34" %}
 {{ string | split(': ')[-1] }}
 ```
 
-### Time
+## Time
 Convert UNIX timestamp to local time
-```{{ (as_timestamp(state_attr('calendar.name','start_time')) - 18000) | timestamp_local }}```
+```yaml
+{{ (as_timestamp(state_attr('calendar.name','start_time')) - 18000) | timestamp_local }}
+```
 
 Get the time an automation was last triggered.
-```{{ as_timestamp(state_attr('automation.name','last_triggered')) | timestamp_custom('%H:%M') }}```
+```yaml
+{{ as_timestamp(state_attr('automation.name','last_triggered')) | timestamp_custom('%H:%M') }}
+```
+
+Timestamp.
+```yaml
+{{ now().strftime("%H:%M:%S")  }}
+```
