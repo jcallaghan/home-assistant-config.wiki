@@ -1,5 +1,7 @@
 I use [WLED](https://github.com/Aircoookie/WLED) for a number of projects around my home to provide me with fun and interactive lighting. Unlike Hue lights where the colour is fixed, WLED works with addressable LED lights and allows you to control each LED individually. The light effects are really great fun especially for holidays.  
 
+Don't forget to take a look at any [issues related to WLED](https://github.com/jcallaghan/home-assistant-config/issues?q=wled+label%3A%22integration%3A+wled%22+sort%3Aupdated-desc).
+
 # Devices
 | Device | Firmware | Board  | LED | PSU | 
 |-------|-------|----------|-----|-----|
@@ -20,5 +22,6 @@ I use [WLED](https://github.com/Aircoookie/WLED) for a number of projects around
 
 # Other information
 * [Dr Zzs - WLED Master](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/search?query=wled)
+* [Dr Zzs examples on GitHub](https://github.com/Snipercaine/WLED-HomeAssistant)
 * [Which firmware should I use?](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary#what-binary-should-i-use)
 * [Pre-Assembled/Pre-Made boards from QuinLED](https://quinled.info/2020/02/11/quinled-dig-uno-pre-assembled-available/)
