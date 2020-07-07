@@ -25,6 +25,6 @@ Don't forget to take a look at any [issues related to WLED](https://github.com/j
 
 # Other information
 * [Dr Zzs - WLED Master](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/search?query=wled)
-* [Dr Zzs examples on GitHub](https://github.com/Snipercaine/WLED-HomeAssistant)
+* [Dr Zzs WLED examples on GitHub](https://github.com/Snipercaine/WLED-HomeAssistant)
 * [Which firmware should I use?](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary#what-binary-should-i-use)
 * [Pre-Assembled/Pre-Made boards from QuinLED](https://quinled.info/2020/02/11/quinled-dig-uno-pre-assembled-available/)
