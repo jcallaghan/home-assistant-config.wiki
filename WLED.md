@@ -2,11 +2,13 @@ I use [WLED](https://github.com/Aircoookie/WLED) for a number of projects around
 
 Don't forget to take a look at any [issues related to WLED](https://github.com/jcallaghan/home-assistant-config/issues?q=wled+label%3A%22integration%3A+wled%22+sort%3Aupdated-desc).
 
+I'm using [0.10.0](https://github.com/Aircoookie/WLED/releases/tag/v0.10.0) on all my devices.
+
 # Devices
 | Device | Firmware | MQTT Group | Board  | LED | PSU | 
 |--------|----------|------------|--------|-----|-----|
-| Wine Barrel (WLED_Wine_Barrel) | [0.10.0](https://github.com/Aircoookie/WLED/releases/tag/v0.10.0) | wled/Dining_Room | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 300 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [400W 5V 80A AC-DC](https://www.amazon.co.uk/gp/product/B01JLYWC3I/) | 
-| Wine Bottle | | | | | |
+| Wine Barrel (WLED_Wine_Barrel) | 0.10.0 | wled/Dining_Room | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 300 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [5V 50W 10A](https://www.amazon.co.uk/gp/product/B07P7FGKN6/) | 
+| Wine Bottle (WLED_Wine_Bottle)| 0.10.0 | wled/Dining_Room | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT off-cut 144 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [5V 400W 80A](https://www.amazon.co.uk/gp/product/B01JLYWC3I/) |
 | Corks | | | | |
 | Florence Drift Wood | | | | |
 | Florence Underbed Lights | | | | |
