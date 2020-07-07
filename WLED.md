@@ -8,4 +8,4 @@ I use [WLED](https://github.com/Aircoookie/WLED) for a number of projects around
 # Other information
 * [Dr Zzs - WLED Master](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/search?query=wled)
 * [Which firmware should I use?](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary#what-binary-should-i-use)
-* [Pre-Assembled/Pre-Made boards from QuinLED](Pre-Assembled/Pre-Made boards)
+* [Pre-Assembled/Pre-Made boards from QuinLED](https://quinled.info/2020/02/11/quinled-dig-uno-pre-assembled-available/)
