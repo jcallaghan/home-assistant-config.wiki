@@ -20,6 +20,9 @@ Don't forget to take a look at any [issues related to WLED](https://github.com/j
 * Bar (TBC)
 * Office desk (TBC)
 
+# FAQ
+* If you want to start the preset cycle on boot, go to LED settings and tick "Save current preset cycle configuration as boot default"
+
 # Other information
 * [Dr Zzs - WLED Master](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/search?query=wled)
 * [Dr Zzs examples on GitHub](https://github.com/Snipercaine/WLED-HomeAssistant)
