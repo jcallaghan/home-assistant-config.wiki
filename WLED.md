@@ -4,6 +4,18 @@ I use [WLED](https://github.com/Aircoookie/WLED) for a number of projects around
 | Device | Firmware | Board  | LED | PSU | 
 |-------|-------|----------|-----|-----|
 | Wine Barrel (WLED_Wine_Barrel) | [0.10.0](https://github.com/Aircoookie/WLED/releases/tag/v0.10.0) | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 300 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [400W 5V 80A AC-DC](https://www.amazon.co.uk/gp/product/B01JLYWC3I/) | 
+| Wine Bottle | | | | |
+| Corks | | | |
+| Florence Drift Wood | | | | 
+| Florence Underbed Lights | | | |
+| Christmas Tree | | | |
+
+# Projects
+* Wine barrel
+* Driftwood
+* Wine bottle
+* Bar (TBC)
+* Office desk (TBC)
 
 # Other information
 * [Dr Zzs - WLED Master](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/search?query=wled)
