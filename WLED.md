@@ -1,0 +1,11 @@
+I use [WLED](https://github.com/Aircoookie/WLED) for a number of projects around my home to provide me with fun and interactive lighting. Unlike Hue lights where the colour is fixed, WLED works with addressable LED lights and allows you to control each LED individually. The light effects are really great fun especially for holidays.  
+
+# Devices
+| Device | Firmware | Board  | LED | PSU | 
+|-------|-------|----------|-----|-----|
+| Wine Barrel (WLED_Wine_Barrel) | [0.10.0](https://github.com/Aircoookie/WLED/releases/tag/v0.10.0) | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 300 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [400W 5V 80A AC-DC](https://www.amazon.co.uk/gp/product/B01JLYWC3I/) | 
+
+# Other information
+* [Dr Zzs - WLED Master](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/search?query=wled)
+* [Which firmware should I use?](https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary#what-binary-should-i-use)
+* [Pre-Assembled/Pre-Made boards from QuinLED](Pre-Assembled/Pre-Made boards)
