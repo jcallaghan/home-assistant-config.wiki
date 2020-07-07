@@ -4,7 +4,7 @@ Don't forget to take a look at any [issues related to WLED](https://github.com/j
 
 # Devices
 | Device | Firmware | MQTT Group | Board  | LED | PSU | 
-|-------|-------|----------|-----|-----|
+|--------|----------|------------|--------|-----|-----|
 | Wine Barrel (WLED_Wine_Barrel) | [0.10.0](https://github.com/Aircoookie/WLED/releases/tag/v0.10.0) | wled/Dining_Room | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 300 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [400W 5V 80A AC-DC](https://www.amazon.co.uk/gp/product/B01JLYWC3I/) | 
 | Wine Bottle | | | | | |
 | Corks | | | | |
