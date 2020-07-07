@@ -11,9 +11,10 @@ I use [WLED](https://github.com/Aircoookie/WLED) for a number of projects around
 | Christmas Tree | | | |
 
 # Projects
-* Wine barrel
-* Driftwood
-* Wine bottle
+* [Wine barrel](https://github.com/jcallaghan/home-assistant-config/issues/186)
+* [Florence's Driftwood](https://github.com/jcallaghan/home-assistant-config/issues/185)
+* [Wine bottle with notifications](https://github.com/jcallaghan/home-assistant-config/issues/150)
+* [WLED Remote](https://github.com/jcallaghan/home-assistant-config/issues/187)
 * Bar (TBC)
 * Office desk (TBC)
 
