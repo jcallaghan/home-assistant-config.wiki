@@ -2,6 +2,10 @@
 
 My house has two cupboards in the hall. One has the washing machine in and the other is used for storage.
 
+![image](https://user-images.githubusercontent.com/7449908/86977157-e83e0580-c173-11ea-98f7-b0ec95aa6d23.png)
+
+## Background
+
 The lights in these cupboards turn on and off automatically based on motion (see [#89](https://github.com/jcallaghan/home-assistant-config/issues/89)). The reason I used motion sensors rather than door contacts is two-fold. When I started out with Zigbee sensors didn't know what I know now and was using my old Hue bridge so I equip each room with a motion sensor. Knowing what I know now I'd still use a motion sensor. Pats self on back. This is because the doors to these cupboards can be left open and as a result of using motion sensors the light is turned off when there is now activity rather than the light remaining on due to the door being open.
 
 I also have used leveraged [Phil Hawthorne's washing machine automation](https://philhawthorne.com/making-dumb-dishwashers-and-washing-machines-smart-alerts-when-the-dishes-and-clothes-are-cleaned/) to tell me when my washing machine is in use through the help of a smart energy plug and door contact on the washing machine door (see [#143](https://github.com/jcallaghan/home-assistant-config/issues/143)).
@@ -34,6 +38,9 @@ Using a number of ```input_datetime``` helpers I track when a collection of chor
 * Battery and air freshener stock tracker
 * Consider moving these to issues and marking them as an idea
 * Review to do in automations
+
+## Lovelace
+Details about the Lovelace panel and cards can be found in [#214](https://github.com/jcallaghan/home-assistant-config/issues/214).
 
 ## Issues
 See issues with ["area: utility"](https://github.com/jcallaghan/home-assistant-config/issues?q=label%3A%22area%3A+utility) tag for more information about this part of my Smart Home.
