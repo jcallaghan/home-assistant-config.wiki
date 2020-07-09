@@ -36,4 +36,4 @@ Using a number of ```input_datetime``` helpers I track when a collection of chor
 * Review to do in automations
 
 ## Issues
-See [issues with "area: utility" tag](https://github.com/jcallaghan/home-assistant-config/issues?q=label%3A%22area%3A+utility) for more information about this part of my Smart Home.
+See issues with ["area: utility"](https://github.com/jcallaghan/home-assistant-config/issues?q=label%3A%22area%3A+utility) tag for more information about this part of my Smart Home.
