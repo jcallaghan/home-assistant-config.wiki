@@ -1,4 +1,5 @@
 # Utility Cupboards
+
 My house has two cupboards in the hall. One has the washing machine in and the other is used for storage.
 
 The lights in these cupboards turn on and off automatically based on motion (see #89). The reason I used motion sensors rather than door contacts is two-fold. When I started out with Zigbee sensors didn't know what I know now and was using my old Hue bridge so I equip each room with a motion sensor. Knowing what I know now I'd still use a motion sensor. This is because the doors to these cupboards can be left open and as a result of using motion sensors the light is turned off when there is now activity rather than the light remaining on due to the door being open.
@@ -24,10 +25,15 @@ Using a number of ```input_datetime``` helpers I track when a collection of chor
 ## Devices
   * 2 x Hue lights and motion sensors
   * TP-Link energy plug
-  * Smartthings multi-sensor fpr washing machine door
+  * Smartthings multi-sensor for washing machine door
   * 2 x Aqara door contacts used as smart key hooks
 
 ## Ideas
 * RFID / magic card washing chore tracker
 * Battery charger cycle stop plug
 * Battery and air freshener stock tracker
+* Consider moving these to issues and marking them as an idea
+* Review to do in automations
+
+## Issues
+See [issues with "area: utility" tag](https://github.com/jcallaghan/home-assistant-config/issues?q=label%3A%22area%3A+utility) for more information about this part of my Smart Home.
