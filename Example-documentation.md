@@ -21,9 +21,9 @@ Using a number of ```input_datetime``` helpers I track when a collection of chor
 * Washing machine in-use status
 * Washing machine-finished notification
 * Washing machine energy and cost
-* Guest room radiator is pre-heated during washing cycle
+* Guest room radiator is pre-heated during the washing cycle
 * Turn washing machine plug on/off when idle
-* Smart key hooks presence and key not back reminders
+* Smart key hooks presence and keys not back reminders
 * Chore reminders to remind me to wash bedding and change the towels
 
 ## Devices
