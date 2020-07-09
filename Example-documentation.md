@@ -17,11 +17,11 @@ In one of the cupboards, we hang our car keys on hooks. I've replaced these hook
 Using a number of ```input_datetime``` helpers I track when a collection of chores were last completed. An example of these related to this area are my washing bedding and towels chores (see [#213](https://github.com/jcallaghan/home-assistant-config/issues/213)). This is where I earn the big points in my house! I change my bedding each week, my daughter's bedding every second stay or each week and my guest bedding after guests have stayed. With these patterns, I get reminders to wash the bedding and update the ```input_datetime``` entity when they've been washed. My goal is to automate this last past using RFID tags (see [#206](https://github.com/jcallaghan/home-assistant-config/issues/206)). Just a shame I can automate the entire process and have the bedding automatically changed too!
 
 ## Features
-* Motion-activated lights
+* Motion-activated lights 
 * Washing machine in-use status
 * Washing machine-finished notification
-* Washing machine energy and cost (utility meter)
-* Guest room radiator is pre-heated during washing cycle (helper)
+* Washing machine energy and cost
+* Guest room radiator is pre-heated during washing cycle
 * Turn washing machine plug on/off when idle
 * Smart key hooks presence and key not back reminders
 * Chore reminders to remind me to wash bedding and change the towels
