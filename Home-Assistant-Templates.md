@@ -63,3 +63,25 @@ Split strings
 {% set string = "WDC_WD40AFRX-68N22N0_WD-W17K02E9YF5: 34" %}
 {{ string | split(': ')[-1] }}
 ```
+
+Random phrases
+```yaml
+          {% set count = expand('group.arriving') | count %}
+          {% set person = expand('group.arriving')|map(attribute='name')|join(' and ') %}
+          {% if count == 1 %}
+          {% set phrases = ["Hello! little fart " ~ person+" is arrived home ",
+          "And the house becomes a home. Welcome back " ~ person,
+          "Just a quick announcement. " ~ person +" has arrived!",
+          "My systems are picking up the presence of additional humans. " ~ person +" has been identified as home.",
+          "Take a note "  ~ person +" is home.",
+          "Hey there " ~ person + " Welcome Home!",
+          "Life is like a song, you’re back where you belong. Welcome home " ~ person,
+          "Welcome back home " ~ person] %}
+          {% else %}
+          {% set phrases = ["Hello. Nice to see you back home my lords",
+          "Hello Guys. High five! How was your day?",
+          "Oh! finally you are back. I have missed you",
+          "And the house becomes a home. Welcome back " ~ person] %}
+          {% endif %}
+          {{ phrases | random}}
+```
