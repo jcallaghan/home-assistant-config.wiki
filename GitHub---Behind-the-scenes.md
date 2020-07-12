@@ -53,7 +53,7 @@ Sync with local config
 ## Actions
 
 ### Label Commenter
-I use a [GitHub action](https://github.com/marketplace/actions/label-commenter) to comment on my issues when certain tags are added. This is mainly to add documentation so I have all the information in one place.
+I use a [GitHub action](https://github.com/marketplace/actions/label-commenter) to comment on my issues when certain labels are added. This is mainly to add documentation so I have all the information in one place.
 1. Create a new personal access token and add it in as a secret within the repo.
 2. Create a new workflow ```.github/workflows/label-commenter.yml```.
 ```yaml
