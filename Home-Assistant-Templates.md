@@ -47,3 +47,18 @@ Timestamp.
   timeout: '00:30:00'
   continue_on_timeout: 'false'
 ```
+
+Expanding groups.
+```yaml
+    - service: script.say
+      data_template:
+        message: >
+          {% set count = expand('group.occupancy') | count %}
+          {% set person = expand('group.occupancy') | map(attribute='name') | join(' and ') %}
+          {% if count == 1 %}
+          {% set phrases = ["Hello! " ~ person+" is arrived home "] %}
+          {% else %}
+          {% set phrases = ["Hello. Nice to see you back home my lords"] %}
+          {% endif %}
+          {{ phrases | random}}
+```
