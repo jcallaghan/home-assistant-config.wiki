@@ -40,3 +40,10 @@ Timestamp.
 ```yaml
 {{ now().strftime("%H:%M:%S")  }}
 ```
+
+[Wait](https://www.home-assistant.io/docs/scripts/#wait) template.
+```yaml
+  wait_template: "{{ is_state('binary_sensor.window_door_sensor', 'on') }}"
+  timeout: '00:30:00'
+  continue_on_timeout: 'false'
+```
