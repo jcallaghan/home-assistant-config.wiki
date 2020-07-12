@@ -19,12 +19,6 @@ Count your automations.
 
 # Automations
 
-## Split string 
-```yaml
-{% set string = "WDC_WD40AFRX-68N22N0_WD-W17K02E9YF5: 34" %}
-{{ string | split(': ')[-1] }}
-```
-
 ## Time
 Convert UNIX timestamp to local time
 ```yaml
@@ -48,6 +42,7 @@ Timestamp.
   continue_on_timeout: 'false'
 ```
 
+## String
 Expanding groups.
 ```yaml
     - service: script.say
@@ -61,4 +56,10 @@ Expanding groups.
           {% set phrases = ["Hello. Nice to see you back home my lords"] %}
           {% endif %}
           {{ phrases | random}}
+```
+
+Split strings
+```yaml
+{% set string = "WDC_WD40AFRX-68N22N0_WD-W17K02E9YF5: 34" %}
+{{ string | split(': ')[-1] }}
 ```
