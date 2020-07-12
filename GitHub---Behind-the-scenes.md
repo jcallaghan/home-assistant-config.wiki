@@ -48,3 +48,48 @@ Sync with local config
 [workflow-shield]: https://github.com/jcallaghan/home-assistant-config/workflows/Home%20Assistant%20Config/badge.svg
 [workflow]: https://github.com/jcallaghan/home-assistant-config/actions
 ```
+
+
+## Actions
+
+### Label Commenter
+I use a [GitHub action](https://github.com/marketplace/actions/label-commenter) to comment on my issues when certain tags are added. This is mainly to add documentation so I have all the information in one place.
+1. Create a new personal access token and add it in as a secret within the repo.
+2. Create a new workflow ```.github/workflows/label-commenter.yml```.
+```yaml
+# .github/workflows/label-commenter.yml
+
+name: Label Commenter
+
+on:
+  issues:
+    types:
+      - labeled
+      - unlabeled
+  pull_request:
+    types:
+      - labeled
+      - unlabeled
+
+jobs:
+  comment:
+    runs-on: ubuntu-18.04
+    steps:
+      - uses: actions/checkout@v2
+        with:
+          ref: master
+
+      - name: Label Commenter
+        uses: peaceiris/actions-label-commenter@v1
+        with:
+          github_token: ${{ secrets.token }}
+          # config_file: .github/label-commenter-config.yml
+```
+3. Then create a ```.github/label-commenter-config.yml``` configuration file which defines what actions happen when a tag is matched.
+```yaml
+labels:
+  - name: "integration: utility_meter"
+    labeled:
+      issue:
+        body: "#HomeAssistant ```utility_meter``` integration documentation - https://www.home-assistant.io/integrations/utility_meter/"
+```
