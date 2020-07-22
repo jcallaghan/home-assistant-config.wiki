@@ -67,8 +67,8 @@ Ring Alarm Button | b7f4a5e65a55415ea9dcb44950bd0a28
 Aqara Button Switch #2 | 93eecc2edd40493ea2461a1b51860fb9
 Aqara Button Switch #3 | e8f1bccfb9aa4eb0a8a0f235e6ffd98b
 
-# Aqara Cube
-rotate_left, rotate_right, shaken, dropped, slide_any_face, slid_face_1...6, knocked_any_face, knocked_face1...6, flipped_any_face, flipped_1...6
+## Aqara Cube
+Supports ```rotate_left```, ```rotate_right```, ```shaken```, ```dropped```, ```slide_any_face```, ```slid_face_1...6```, ```knocked_any_face```, ```knocked_face1...6```, ```flipped_any_face```, ```flipped_1...6```
 Device | Device ID
 -------|----------
 Magic Cube #1 | 1a3d299cb7e2488c9cfb7fc948064a82
