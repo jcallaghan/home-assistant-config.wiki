@@ -10,3 +10,6 @@ https://hackernoon.com/raspberry-pi-headless-install-462ccabd75d0
 
 sudo raspi-config
 https://phoenixnap.com/kb/docker-on-raspberry-pi
+https://www.raspberrypi.org/downloads/raspberry-pi-os/
+https://ubuntu.com/download/raspberry-pi-core
+
