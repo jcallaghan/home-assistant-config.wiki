@@ -107,3 +107,5 @@ Links to other repos. Discord. Twitter etc.
 # Draft
 Warning! You are not connected to the Internet.
 https://github.com/esphome/issues/issues/999
+
+https://esphome.io/guides/automations.html#automation great for tips on integrating home assistant entities in ESPHome
