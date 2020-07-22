@@ -14,8 +14,8 @@ dropped | device_dropped
 shaken | device_shaken
 rotate | device_rotated
 
-### Hue remote button behaviour
-Behaviour type | Mapping (subtype)
+### Button behaviour (subtype)
+Behaviour type | Mapping
 ----------|--------
 Button pressed | remote_button_short_press
 Button released after short press | remote_button_short_release
