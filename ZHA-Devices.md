@@ -61,7 +61,7 @@ Aqara Button Switch v1 #2 | ?
 ## Aqara V2 Buttons
 Supports ```short_press```, ```double_press```, ```long_press``` and ```long_release```.
 
-The UI appears to indicate ```shaken``` are also possible but these don't appear when listening to ```zha_event``` events.
+The UI appears to indicate ```shaken``` is also available but these don't appear when listening to ```zha_event``` events.
 Device | Device ID
 -------|----------
 Bedroom Button Switch |c506a4cec1354ca5b9a38eb14b06d147
