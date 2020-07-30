@@ -8,7 +8,7 @@ Don't forget to take a look at any [issues related to WLED](https://github.com/j
 | Wine Barrel (WLED_Wine_Barrel) | 0.10.0 | wled/Dining_Room | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 300 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [5V 50W 10A](https://www.amazon.co.uk/gp/product/B07P7FGKN6/) | 
 | Wine Bottle (WLED_Wine_Bottle)| 0.10.0 | wled/Dining_Room | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT off-cut 144 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [5V 400W 80A](https://www.amazon.co.uk/gp/product/B01JLYWC3I/) |
 | Corks | | | | |
-| Florence Drift Wood | 0.10.0 | wled/Florence_Drift_Wood | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 300 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [5V 50W 10A](https://www.amazon.co.uk/gp/product/B07P7FGKN6/) |
+| Florence Drift Wood | 0.10.0 | wled/Florence_Drift_Wood | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 230 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | [5V 50W 10A](https://www.amazon.co.uk/gp/product/B07P7FGKN6/) |
 | Florence Underbed Lights | 0.10.0 | wled/Florence_Underbed | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [WS2812B, Black, Unprotected, 16.4FT 215 LEDs](https://www.amazon.co.uk/gp/product/B0744C1ZMG) | Shared with Driftwood |
 | Christmas Tree | | | | |
 
