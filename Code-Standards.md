@@ -1,19 +1,34 @@
 ## Automation
-I try to follow this standard in all my automations. I also like to add a single line space between triggers, conditions and actions to make the file more readable. I don't need to add a condition I leave ```condition: []``` in file which makes it clear there are no conditions.
+I try to follow this standard in all my automations. 
+* I like to add single line spaces between each trigger, condition and action to make the file more readable. 
+* I also add a basic comment to explain what is happening in that block.
+* I always leave the condition section in even if I have no conditions by using ```condition: []``` which makes it clear there are no conditions.
+* I default to single quotes ```'``` unless working with a template.
+* If I have sections commented out or ideas I add a ``` # //TODO comment``` comment to help when I come back but also because I can search for these as well as use the GitHub issues extension to integrate these comments with my GitHub issues.
+* Where I have related issues in GitHub I add the issue number or link to the related issue using ``` # //RELATED```.
+
 ```yaml
-alias: 'Area - Title'
-id: 'unique_id'
-description: 'Help description'
+
+alias: 'Area - Automation descripton'
+id: '8caa45ed-7406-40ea-96a6-d6ffecf27390'
+description: 'Helpful description'
+initial_state: true
+mode: single
 
 trigger: []
 
 condition: []
 
-action: []
+action:
 
-# To do
-# Add note about items that still need work where appropriate.
+  # HTML5 notification to all devices.
+  - service: notify.html5_notification
+    data_template:
+      title: ''
+      message: ''
 
-# Related
-# Add GitHub issue numbers to related items.
+# //TODO Add note about items that still need work where appropriate.
+
+# //RELATED 
+# Add GitHub issue link or number about related items.
 ```
