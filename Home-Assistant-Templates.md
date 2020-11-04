@@ -64,6 +64,21 @@ Split strings
 {{ string | split(': ')[-1] }}
 ```
 
+Add new line space to message in a template. 
+```yaml
+action:
+    - service: notify.html5_notification
+      data:
+        target: {{ entity_id }}
+        message: >
+          The system is Online
+
+          The Alarm is currently {{ states('input_boolean.alarm') }}
+
+          Current Mode is: {{ states('input_select.alarm_mode') }}
+```
+Credit: [antikotah](https://www.reddit.com/r/homeassistant/comments/7r6rtu/new_line_characters_in_multiline_templates_can_it/dsunqiu/
+
 Random phrases
 ```yaml
           {% set count = expand('group.arriving') | count %}
