@@ -77,7 +77,7 @@ action:
 
           Current Mode is: {{ states('input_select.alarm_mode') }}
 ```
-Credit: [antikotah](https://www.reddit.com/r/homeassistant/comments/7r6rtu/new_line_characters_in_multiline_templates_can_it/dsunqiu/
+Credit: [antikotah](https://www.reddit.com/r/homeassistant/comments/7r6rtu/new_line_characters_in_multiline_templates_can_it/dsunqiu/)
 
 Random phrases
 ```yaml
