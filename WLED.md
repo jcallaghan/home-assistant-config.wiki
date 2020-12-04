@@ -15,6 +15,7 @@ Don't forget to take a look at any [issues related to WLED](https://github.com/j
 
 ^ add segments and MQTT group/topic to above table.
 I'm using [0.11.0](https://github.com/Aircoookie/WLED/releases/tag/v0.11.0) on all my devices.
+Pin D2 on ESP32 and D4 on ESP2866
 
 # Projects
 * [Wine barrel](https://github.com/jcallaghan/home-assistant-config/issues/186)
