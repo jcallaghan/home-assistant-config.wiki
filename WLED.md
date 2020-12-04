@@ -13,6 +13,7 @@ Don't forget to take a look at any [issues related to WLED](https://github.com/j
 | Florence Rewards Star | 0.11.0 | wled/Florence_Rewards_Star | [ESP32 Dev Wroom](https://www.amazon.co.uk/gp/product/B07DQFG46V) | [.](.) | 5V wall plug |
 | Christmas Tree | | | | |
 
+^ add segments and MQTT group/topic to above table.
 I'm using [0.11.0](https://github.com/Aircoookie/WLED/releases/tag/v0.11.0) on all my devices.
 
 # Projects
